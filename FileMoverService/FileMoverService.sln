@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileMoverService", "FileMoverService\FileMoverService.csproj", "{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "FileMoverServiceSetup", "FileMoverServiceSetup\FileMoverServiceSetup.vdproj", "{DBBB6700-1372-4DCC-A46E-BF9B4C2FB43C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBBB6700-1372-4DCC-A46E-BF9B4C2FB43C}.Debug|Any CPU.ActiveCfg = Debug
+		{DBBB6700-1372-4DCC-A46E-BF9B4C2FB43C}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1EEB0FC7-FD46-443E-845F-267A9ACCDAED}
+	EndGlobalSection
+EndGlobal

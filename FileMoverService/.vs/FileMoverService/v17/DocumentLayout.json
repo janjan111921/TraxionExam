@@ -1,0 +1,239 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TraxionExam\\exam\\FileMoverService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}|FileMoverService\\FileMoverService.csproj|d:\\traxionexam\\exam\\filemoverservice\\filemoverservice\\projectinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}|FileMoverService\\FileMoverService.csproj|solutionrelative:filemoverservice\\projectinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}|FileMoverService\\FileMoverService.csproj|D:\\TraxionExam\\exam\\FileMoverService\\filemoverservice\\filemoverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}|FileMoverService\\FileMoverService.csproj|solutionrelative:filemoverservice\\filemoverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}|FileMoverService\\FileMoverService.csproj|D:\\TraxionExam\\exam\\FileMoverService\\filemoverservice\\filemoverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}|FileMoverService\\FileMoverService.csproj|solutionrelative:filemoverservice\\filemoverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}|FileMoverService\\FileMoverService.csproj|D:\\TraxionExam\\exam\\FileMoverService\\filemoverservice\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}|FileMoverService\\FileMoverService.csproj|solutionrelative:filemoverservice\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}|FileMoverService\\FileMoverService.csproj|D:\\TraxionExam\\exam\\FileMoverService\\filemoverservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59EDC0A0-EA2E-4A75-861E-8F73BB25BA18}|FileMoverService\\FileMoverService.csproj|solutionrelative:filemoverservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 317,
+          "SelectedChildIndex": 35,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:39:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:41:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:43:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:45:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:47:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:49:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:51:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:53:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:55:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:57:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:59:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:61:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:63:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:73:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:75:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:77:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:79:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:81:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:83:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:67:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:71:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:85:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:68:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:90:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:92:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:94:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:96:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProjectInstaller.cs [Design]",
+              "DocumentMoniker": "D:\\TraxionExam\\exam\\FileMoverService\\FileMoverService\\ProjectInstaller.cs",
+              "RelativeDocumentMoniker": "FileMoverService\\ProjectInstaller.cs",
+              "ToolTip": "D:\\TraxionExam\\exam\\FileMoverService\\FileMoverService\\ProjectInstaller.cs [Design]",
+              "RelativeToolTip": "FileMoverService\\ProjectInstaller.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T07:33:50.883Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileMoverService.cs [Design]",
+              "DocumentMoniker": "D:\\TraxionExam\\exam\\FileMoverService\\FileMoverService\\FileMoverService.cs",
+              "RelativeDocumentMoniker": "FileMoverService\\FileMoverService.cs",
+              "ToolTip": "D:\\TraxionExam\\exam\\FileMoverService\\FileMoverService\\FileMoverService.cs [Design]",
+              "RelativeToolTip": "FileMoverService\\FileMoverService.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T07:32:28.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\TraxionExam\\exam\\FileMoverService\\FileMoverService\\App.config",
+              "RelativeDocumentMoniker": "FileMoverService\\App.config",
+              "ToolTip": "D:\\TraxionExam\\exam\\FileMoverService\\FileMoverService\\App.config",
+              "RelativeToolTip": "FileMoverService\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-18T04:28:15.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TraxionExam\\exam\\FileMoverService\\FileMoverService\\Program.cs",
+              "RelativeDocumentMoniker": "FileMoverService\\Program.cs",
+              "ToolTip": "D:\\TraxionExam\\exam\\FileMoverService\\FileMoverService\\Program.cs",
+              "RelativeToolTip": "FileMoverService\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T04:21:05.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FileMoverService.cs",
+              "DocumentMoniker": "D:\\TraxionExam\\exam\\FileMoverService\\FileMoverService\\FileMoverService.cs",
+              "RelativeDocumentMoniker": "FileMoverService\\FileMoverService.cs",
+              "ToolTip": "D:\\TraxionExam\\exam\\FileMoverService\\FileMoverService\\FileMoverService.cs",
+              "RelativeToolTip": "FileMoverService\\FileMoverService.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABwAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T04:16:50.358Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

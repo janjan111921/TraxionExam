@@ -1,0 +1,15 @@
+D:\TraxionExam\exam\FileMoverService\FileMoverService\obj\Debug\FileMoverService.csproj.AssemblyReference.cache
+D:\TraxionExam\exam\FileMoverService\FileMoverService\obj\Debug\FileMoverService.csproj.CoreCompileInputs.cache
+D:\TraxionExam\exam\FileMoverService\FileMoverService\bin\Debug\FileMoverService.exe.config
+D:\TraxionExam\exam\FileMoverService\FileMoverService\bin\Debug\FileMoverService.exe
+D:\TraxionExam\exam\FileMoverService\FileMoverService\bin\Debug\FileMoverService.pdb
+D:\TraxionExam\exam\FileMoverService\FileMoverService\bin\Debug\log4net.dll
+D:\TraxionExam\exam\FileMoverService\FileMoverService\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\TraxionExam\exam\FileMoverService\FileMoverService\bin\Debug\log4net.pdb
+D:\TraxionExam\exam\FileMoverService\FileMoverService\bin\Debug\log4net.xml
+D:\TraxionExam\exam\FileMoverService\FileMoverService\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\TraxionExam\exam\FileMoverService\FileMoverService\obj\Debug\FileMove.72C4BAD0.Up2Date
+D:\TraxionExam\exam\FileMoverService\FileMoverService\obj\Debug\FileMoverService.exe
+D:\TraxionExam\exam\FileMoverService\FileMoverService\obj\Debug\FileMoverService.pdb
+D:\TraxionExam\exam\FileMoverService\FileMoverService\obj\Debug\FileMoverService.ProjectInstaller.resources
+D:\TraxionExam\exam\FileMoverService\FileMoverService\obj\Debug\FileMoverService.csproj.GenerateResource.cache
